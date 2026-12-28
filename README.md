@@ -21,7 +21,7 @@ For example, summing `[-2, 3, 4]` gives 5. To meet the request “sum positive v
 | **I** · From Python to Language Models | [350 pages](https://github.com/abdullah2234-tech/practical-ai-engineering/blob/main/volume-1/Practical-AI-Engineering.pdf) | [73 workshops](https://github.com/abdullah2234-tech/practical-ai-engineering/tree/main/volume-1) |
 | **II** · Building Autonomous Agents | [151 pages](https://github.com/abdullah2234-tech/practical-ai-engineering/blob/main/volume-2/Practical-AI-Engineering-Vol-II.pdf) | [30 workshops](https://github.com/abdullah2234-tech/practical-ai-engineering/tree/main/volume-2) |
 
-[Try the five-minute lab](https://github.com/abdullah2234-tech/practical-ai-engineering#try-a-five-minute-experiment) · [Download the books and code](https://github.com/abdullah2234-tech/practical-ai-engineering/releases/tag/v1.0.0)
+[Try the five-minute lab](https://github.com/abdullah2234-tech/practical-ai-engineering#try-a-five-minute-experiment) · [Download the books and code](https://github.com/abdullah2234-tech/practical-ai-engineering/releases/latest)
 
 ## [NetSim Pro 3](https://github.com/abdullah2234-tech/NetSim-Pro)
 
