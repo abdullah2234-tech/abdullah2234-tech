@@ -10,9 +10,11 @@ I’m Abdullah, a software engineering student. I like taking a question from cl
 
 ## [Practical AI Engineering](https://github.com/abdullah2234-tech/practical-ai-engineering)
 
-**Can a coding agent learn from a test it just failed?**
+**The coding agent searches combinations of 24 reviewed Python operations. It uses no LLM.**
 
-I wrote a two-volume course for students who want to build AI on their own computer. Start with a few lines of Python, train a small Transformer, then watch a local coding agent repair a function that counted negative numbers by mistake.
+In Volume I, I show how to train a small Transformer from scratch. Volume II builds a separate local program that ranks short sequences of operations and checks them against examples. When a review fails, the program keeps that case for the rest of the search. Its model weights stay the same.
+
+For example, summing `[-2, 3, 4]` gives 5. To meet the request “sum positive values,” the agent finds a two-step solution that filters first and returns 7.
 
 | Volume | Read | Practice |
 | --- | --- | --- |
